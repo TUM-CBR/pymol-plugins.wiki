@@ -16,3 +16,6 @@ Same procedure as Windows but you must ensure the `clustalo` executable is in yo
 
 # Documentation
 * [Running SCHEMA-RASPP](https://github.com/TUM-CBR/pymol-plugins/wiki/SCHEMA-RASPP)
+
+# Nigthly Build
+Every time a new feature is added to the "CBR Tools" source code, the "Nightly Build" will be updated in the [releases page.](https://github.com/TUM-CBR/pymol-plugins/releases) You are welcome to install that version to test out the latest features. Although we aim to always have functional nightly releases, we anticipate they will contian bugs so use with caution and please report any issues you encounter so the "Official Release" can become better.
