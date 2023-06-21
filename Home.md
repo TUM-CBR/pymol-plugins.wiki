@@ -14,8 +14,21 @@
 ## Linux/MacOS
 Same procedure as Windows but you must ensure the `clustalo` executable is in your path. Go to the [Clustal Omega](http://www.clustal.org/omega/) website for information.
 
+# Getting Started
+
+After installing the plugin, the "CBR Tools" option will show up on the PyMol "Plugin" menu item:
+
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/547b295e-cb0c-4b6c-8425-27a7941ef107)
+
+Once selected, you will be greeted with the launcher:
+
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/95308966-ab08-4f83-9831-fa293e92f0ee)
+
+The launcher allows you to access all of the tools available in the plugin by clicking the relevant button. See the "Documentation" section below for information about each of the tools. 
+
 # Documentation
-* [Running SCHEMA-RASPP](https://github.com/TUM-CBR/pymol-plugins/wiki/SCHEMA-RASPP)
+* [SCHEMA-RASPP](https://github.com/TUM-CBR/pymol-plugins/wiki/SCHEMA-RASPP)
+* [MSA Viewer](https://github.com/TUM-CBR/pymol-plugins/wiki/MSA-Viewer)
 
 # Nightly Build
 Every time a new feature is added to the "CBR Tools" source code, the "Nightly Build" will be updated in the [releases page.](https://github.com/TUM-CBR/pymol-plugins/releases) You are welcome to install that version to test out the latest features. Although we aim to always have functional nightly releases, we anticipate they will contian bugs so use with caution and please report any issues you encounter so the "Official Release" can become better.
