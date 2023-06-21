@@ -1,0 +1,1 @@
+The "MSA Viewer" tool allows you to visualize the regions with conserved amino-acids in a MSA file.
