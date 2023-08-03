@@ -9,6 +9,7 @@ SCHEMA needs a structure in order to identify contacts. It is possible to select
 fetch 1gxm
 ```
 After retrieving the structure we can click the "Refresh" button and select one of the chains. In this case we will use "1gxm/A/A":
+
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/773b96be-7334-4437-87c4-1292987f582a)
 
 ## Step 2
