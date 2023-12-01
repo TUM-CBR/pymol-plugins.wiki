@@ -1,7 +1,7 @@
 # Installation
 ## Windows
 1. You must have [PyMol](https://pymol.org/2/) installed.
-2. Download the "pymol-plugins-win" file from the [releases](https://github.com/TUM-CBR/pymol-plugins/releases) section.
+2. Download the latest nightly build of "pymol-plugins-win" file from the [releases](https://github.com/TUM-CBR/pymol-plugins/releases) section.
 3. Open the "Plugin Manager"
 
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/9891e671-595a-4236-973f-5f24c8af6f84)
