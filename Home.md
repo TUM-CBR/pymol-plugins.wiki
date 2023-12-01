@@ -1,7 +1,10 @@
 # Installation
 ## Windows
 1. You must have [PyMol](https://pymol.org/2/) installed.
-2. Download the latest nightly build of "pymol-plugins-win" file from the [releases](https://github.com/TUM-CBR/pymol-plugins/releases) section.
+2. Download the latest nightly build of "cbr-tools-202XXXXX-win64.zip" file from the [releases](https://github.com/TUM-CBR/pymol-plugins/releases) section.
+
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/eb64776b-4f7b-4f6f-84bb-44438e326a0e)
+
 3. Open the "Plugin Manager"
 
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/9891e671-595a-4236-973f-5f24c8af6f84)
@@ -12,7 +15,12 @@
 5. The CBR PyMol plugins will now run every time your PyMol is started.
 
 ## Linux/MacOS
-Same procedure as Windows but you must ensure the `clustalo` executable is in your path. Go to the [Clustal Omega](http://www.clustal.org/omega/) website for information.
+Currently, there is no official build for Linux and OSX. As the plugin is written in Python, it is possible to run on any platform. However, the following is needed for correct operation of all components:
+
+* The `clustalo` executable is in your path. Go to the [Clustal Omega](http://www.clustal.org/omega/) website for information.
+* The `cbr-tools-extra` executable is needed in your path. This can be obtained at: [https://github.com/TUM-CBR/cbr-tools-extra](https://github.com/TUM-CBR/cbr-tools-extra)
+
+You can look at the [pre-release.yml](https://github.com/TUM-CBR/pymol-plugins/blob/main/.github/workflows/pre-release.yml) file to understand how the Windows version is packaged and follow suit on other platforms.
 
 # Getting Started
 
