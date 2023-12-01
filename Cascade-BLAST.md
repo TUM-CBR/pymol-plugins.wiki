@@ -38,11 +38,7 @@ Below is how these parameters look like:
 
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/c582771f-9398-436b-8f54-7990efec469c)
 
-After hitting the "Create" button, a new window will open that looks like:
-
-![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/8984cf05-763c-478e-be0c-d9d189a2480b)
-
-This is the indication that a search is taking place. You can look at some details if you like (very technical) by hitting the "Details" button. It will display some information about the searchers being carried out. You can double-click any cell to see the full value. In particular, clicking the cells as the one highlighted below:
+After hitting the "Create" button, a new window will open showing a progress monitor. This is the indication that a search is taking place. You can look at some details if you like (very technical) by hitting the "Details" button. It will display some information about the searchers being carried out. You can double-click any cell to see the full value. In particular, clicking the cells as the one highlighted below:
 
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/d7cf72bd-2c2e-4040-ac38-0de40c95f70e)
 
