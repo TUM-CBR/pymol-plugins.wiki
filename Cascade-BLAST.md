@@ -54,5 +54,27 @@ The "Open Copy" button can be used to view the current state of the search if on
 
 ## Viewing Results
 
-After the search completes, using the "Option 1" of the main application or using the "Open Copy" button of the searching interface will bring you to the results inspector. 
+After the search completes, using the "Option 1" of the main application or using the "Open Copy" button of the searching interface will bring you to the results inspector. A sample results set from the previous section is available here [Methanogenesis](https://drive.google.com/file/d/12kEJfp7bTUsQuih9dMWaj49DzdvhwVhM/view?usp=drive_link), which you can use to immediately open the viewer. This looks like:
+
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/4a520e43-de11-47f6-8798-0914c3ed61ab)
+
+This view provides controls on the first row to filter out organisms by three criteria: "any", "less" and "greater". Suppose we wanted to find organisms that lack the gene that codes the "420-Dependent Hydrogenase", we can set the filter to only include organisms that have an identity for that enzyme less than 60%:
+
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/c22427e8-1a51-4f95-8478-dc5b147a5ea6)
+
+We can then hit the "Filter" button to get the filtered results: 
+
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/89eed73b-7f62-4276-b0d8-4bcc7a9e2253)
+
+We can further refine our search. Suppose we want organisms that do contain the gene for "Formyl Transferase". We can then ask the program to only include organisms which have an identity above 85% for that enzyme as shown below:
+
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/406d06e8-9eae-40ac-b077-ed7a256d454d)
+
+We once again hit the "Filter" button to obtain new results:
+
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/3e118ff5-21ff-4394-976c-b0ea64a24d27)
+
+Finally, we can save these results for later consultation in order to avoid running the slow process of constructing the result set. Use the "Save Results" button to save a copy. This copy can later be opened using the "Select File" button:
+
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/62c5ee0c-04b3-4281-9d3b-d79229fe44a8)
 
