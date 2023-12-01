@@ -30,13 +30,9 @@ After installing the plugin, the "CBR Tools" option will show up on the PyMol "P
 
 Once selected, you will be greeted with the launcher:
 
-![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/95308966-ab08-4f83-9831-fa293e92f0ee)
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/d733eb20-a30a-4005-b346-1dc6e13861d7)
 
-The launcher allows you to access all of the tools available in the plugin by clicking the relevant button. See the "Documentation" section below for information about each of the tools. 
-
-# Documentation
-* [SCHEMA-RASPP](https://github.com/TUM-CBR/pymol-plugins/wiki/SCHEMA-RASPP)
-* [MSA Viewer](https://github.com/TUM-CBR/pymol-plugins/wiki/MSA-Viewer)
+The launcher allows you to access all of the tools available in the plugin by clicking the relevant button. See the "Documentation" section below for information about each of the tools. See the relevant links of the right of this page for additional documentation of the applications.
 
 # Nightly Build
 Every time a new feature is added to the "CBR Tools" source code, the "Nightly Build" will be updated in the [releases page.](https://github.com/TUM-CBR/pymol-plugins/releases) You are welcome to install that version to test out the latest features. Although we aim to always have functional nightly releases, we anticipate they will contian bugs so use with caution and please report any issues you encounter so the "Official Release" can become better.
