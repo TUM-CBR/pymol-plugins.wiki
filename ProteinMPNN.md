@@ -1,7 +1,7 @@
 
 ![proteinMPNN](https://github.com/TUM-CBR/pymol-plugins/assets/926903/1f6567e6-89ed-463f-b0d2-84e689fd24bc)
 
-#ProteinMPNN
+# ProteinMPNN
 
 This is a tool which uses [ProteinMPNN](https://github.com/dauparas/ProteinMPNN) to design protein sequences. You can [read the ProteinMPNN paper](https://www.biorxiv.org/content/10.1101/2022.06.03.494563v1) to learn more about the algorithm. This page explains how to use the tool offered by CBR tools for using ProteinMPNN to design proteins.
 
