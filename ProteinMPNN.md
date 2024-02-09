@@ -1,4 +1,3 @@
-
 ![proteinMPNN](https://github.com/TUM-CBR/pymol-plugins/assets/926903/1f6567e6-89ed-463f-b0d2-84e689fd24bc)
 
 # ProteinMPNN
@@ -14,6 +13,7 @@ Our objective will be to create a sequence that eliminates the Tryptophan locate
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/204cec4f-558a-4b84-8031-8c4a7ac8599f)
 
 We can then proceed to give what we have selected a meaningful name such as "positions_to_engineer" using PyMol's rename functionality:
+
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/49bfbb91-0478-4923-9a8a-6dedc1f76cb0)
 
 We are now ready to engineer our first sequences. Open the "ProteinMPNN" application and hit the refresh button. The user interface should display the "positions_to_engineer" in the list. Proceed to set the "include" box next to the name to "checked":
