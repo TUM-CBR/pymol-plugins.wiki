@@ -1,5 +1,5 @@
 # Installation
-## Windows
+## Official PyMOL on Windows
 1. You must have [PyMol](https://pymol.org/2/) installed.
 2. Download the latest nightly build of "cbr-tools-202XXXXX-win64.zip" file from the [releases](https://github.com/TUM-CBR/pymol-plugins/releases) section.
 
@@ -13,6 +13,19 @@
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/2b345fdd-5b86-44e3-bd91-b46bcd951b49)
 
 5. The CBR PyMol plugins will now run every time your PyMol is started.
+
+## Anaconda/Conda Users
+This suite is compatible with the open-source PyMol distribution [available at conda-forge](https://anaconda.org/conda-forge/pymol-open-source). However, additional packages must be installed manually as they do not get installed automatically with this distribution. Run the following in your conda terminal to install:
+
+1. Install PyMOL Open-Source
+```
+ conda install conda-forge::pymol-open-source
+```
+2. Install missing packages
+```
+pip install numpy biopython requests
+```
+If you are using Linux or MacOS, please see the following section as well.
 
 ## Linux/MacOS
 Currently, there is no official build for Linux and OSX. As the plugin is written in Python, it is possible to run on any platform. However, the following is needed for correct operation of all components:
@@ -28,9 +41,9 @@ After installing the plugin, the "CBR Tools" option will show up on the PyMol "P
 
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/547b295e-cb0c-4b6c-8425-27a7941ef107)
 
-Once selected, you will be greeted with the launcher:
+Once selected, you will be greeted with the main launcher:
 
-![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/d733eb20-a30a-4005-b346-1dc6e13861d7)
+![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/4851c720-f38f-475a-a055-2d1ad2259510)
 
 The launcher allows you to access all of the tools available in the plugin by clicking the relevant button. See the "Documentation" section below for information about each of the tools. See the relevant links of the right of this page for additional documentation of the applications.
 
