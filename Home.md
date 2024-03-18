@@ -10,6 +10,7 @@
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/9891e671-595a-4236-973f-5f24c8af6f84)
 
 4. Select the "Install New Plugin" tab and use the "Choose file" button to find the "pymol-plugins-win.zip" file downloaded in step 2.
+
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/2b345fdd-5b86-44e3-bd91-b46bcd951b49)
 
 5. The CBR PyMol plugins will now run every time your PyMol is started.
