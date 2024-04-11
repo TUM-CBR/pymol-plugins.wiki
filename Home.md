@@ -26,7 +26,18 @@ This suite is compatible with the open-source PyMol distribution [available at c
 ```
 pip install numpy biopython requests
 ```
+
 If you are using Linux or MacOS, please see the following section as well.
+
+### Troubleshooting
+
+Unlike the official PyMOL release from Schrodinger, the Anaconda version may vary from machine to machine. This makes it impossible to test all possible cases and ensure the plugin will be compatible. If you are running into problems using Anaconda, you can try the following:
+
+#### Ensure you have the latest version
+You can update PyMOL by running the following in your conda terminal:
+```
+conda update -c conda-forge pymol-open-source
+```
 
 ## Linux/MacOS
 Currently, there is no official build for Linux and OSX. As the plugin is written in Python, it is possible to run on any platform. However, the following is needed for correct operation of all components:
