@@ -1,9 +1,8 @@
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/27a63a4c-fb02-404c-a6bf-7fb8a40f0921)
-# MSA Cleaner
 
 MSA cleaner is an interactive tool which helps with the task of eliminating problematic sequences from a multiple sequence alignment (MSA). Unlike other tools which tackle this task, this tool intends to be interactive, so the researcher can focus on building an MSA with the attributes that interest her.
 
-## Getting Started
+# Getting Started
 
 To use this tool, you must first create a multiple sequence alignment. There are many tools, such as [Clustal](http://www.clustal.org/omega/), for this purpose. For this tutorial, we will use a reference MSA file which can be found at: [https://raw.githubusercontent.com/TUM-CBR/pymol-plugins/feature/msacleaner-vectorized/ui_demo/MsaCleaner/1/FormylTransferase.aln.fa](https://raw.githubusercontent.com/TUM-CBR/pymol-plugins/feature/msacleaner-vectorized/ui_demo/MsaCleaner/1/FormylTransferase.aln.fa).
 
@@ -23,7 +22,7 @@ The application contains the following sections:
 4. *Cleaner Widgets*: The widgets used to run cleaning algorithms.
 5. *General Controls*: Controls to manipulate and load MSA files.
 
-## Green/Red Lists
+# Green/Red Lists
 
 It is often the case that you are building an alignment around a specific sequence(s). For this purpose, the app offers the ability to "green-list". If a sequence is green-listed, it will not be removed from the alignment regardless of what you do. In a similar fashion, you can red-list a sequence which will guarantee the removal.
 
@@ -31,7 +30,7 @@ For this example, the sequence named "Formyl_Transferase" is our sequence of int
 
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/2ae610be-aee9-45b7-9582-2690c10fa960)
 
-## Your first Prunning
+# Your first Prunning
 
 The flow of this program works by iteratively pruning out sequences that contribute to gaps in the alignment. The most obvious way to reduce gaps is to eliminate long sequences. Lets start there. Click on the "Sequence Length" tab which can be found in the "Cleaner Widgets" are of the application to see the respective tool:
 
@@ -55,7 +54,7 @@ At this point, the application is only making a proposal (no changes to the alig
 
 ![image](https://github.com/TUM-CBR/pymol-plugins/assets/926903/32977cd4-6097-43ce-9016-4d024491ce57)
 
-## The Second Prunning
+# The Second Prunning
 
 Eliminating long sequences is useful, but is also very limited. We now have sequences of similar lengths with lots of huge gaps all over the place. You can see that the alignment is 577 positions long while the longest sequence is only 342 residues long. More advanced methods are needed. One such method is the "Gap Divergence" algorithm which you can open by selecting the respective tab in the "Cleaner Widgets" section:
 
@@ -69,7 +68,7 @@ Try moving the "Gap Divergence" slider to 0.8, you can see that the application 
 
 This yields an efficiency of 2.16, a very good value still! Lets proceed and prune again!
 
-## Scoping
+# Scoping
 
 As explained before, each position is assigned a penalty and the penalties are added up to compute the overall sequence penalty. However, in some cases we would like to focus our efforts on specific parts of the alignment, instead of the whole alignment. This is where scoping comes handy. It essentially restricts the positions that will be considered in the overall score.
 
@@ -79,19 +78,19 @@ The widgets in the "Cleaner Widgets" section offer two sliders to control the sc
 
 Try scoping different parts of the alignment and playing with the threshold control, you will see that the behavior changes as the penalization will be restricted to different parts of the alignment.
 
-## About Penalization
+# About Penalization
 
 In the previous section we used one of the penalization approaches: "Gap Divergence". There are two more methods, namely "Eliminate Long Inserts" and "Eliminate Large Gaps". This section briefly describes who these methods compute penalties.
 
-### Gap Divergence
+## Gap Divergence
 
 The idea of this method is to assign at every position, where the sequence has a residue, a value proportional to the number of gaps at that position in the alignment (zero if the position is a gap). The intuition is that the more gaps that occur where the sequence has a residue, the worse that position for the alignment.
 
-### Eliminate Large Gaps
+## Eliminate Large Gaps
 
 This method penalizes sequences that have residues in regions considered as gaps. The penalization is proportional to the size of the gap and the number of residues the sequence has at that region. The first step is to define what is considered a gap. That's determined by the "continuity threshold". This defines what proportion of sequences must have gaps at a position for that position to be considered a gap. A value of 0.8 means that a position is considered a gap if at least 80% of the sequences have a gap in that position.
 
-### Eliminate Long Inserts
+## Eliminate Long Inserts
 
 This methods works like the "Eliminate Large Gaps" method but differs in that the penalty given is proportional to the number of continuous residues that a sequence has in a gap.
 
